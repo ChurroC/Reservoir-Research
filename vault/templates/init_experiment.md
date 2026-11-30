@@ -38,10 +38,10 @@ const plotNames = (plotsFolder && plotsFolder.children)
     : [];
 
 // 3. Build the initial note content
-let output = `\nblah blah`;
+let output = `\nblah`;
 
 for (const sec of sections) {
-    output += `\n\n## \`${sec}\`\n- blah blah \n- **Plots:**\n`;
+    output += `\n\n## \`${sec}\`\n- blah \n- **Plots:**\n`;
     
     const prefix = getLeadingPrefix(sec);
     if (!prefix) continue;
@@ -49,7 +49,7 @@ for (const sec of sections) {
     const matchingPlots = plotNames.filter(plot => getLeadingPrefix(plot) === prefix);
     for (const plot of matchingPlots) {
         output += `    - **${plot}**![${plot}](./plots/${plot})\n`;
-        output += `        - blah blah\n`;
+        output += `        - blah\n`;
     }
 }
 

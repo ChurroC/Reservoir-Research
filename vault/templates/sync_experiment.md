@@ -36,7 +36,7 @@ const sections = fileNames.sort(naturalSort);
 for (const sec of sections) {
     const header = `\n\n## \`${sec}\``;
     if (!text.includes(`## \`${sec}\``)) {
-        text += `${header}\n- blah blah \n- **Plots:**\n`;
+        text += `${header}\n- blah \n- **Plots:**\n`;
         addedSections++;
     }
 }
@@ -67,7 +67,7 @@ if (plotsFolder && plotsFolder.children) {
             }
 
             const newPlotNum = getPlotNumber(plot);
-            const plotBlock = `    - **${plot}**![${plot}](./plots/${plot})\n        - blah blah\n`;
+            const plotBlock = `    - **${plot}**![${plot}](./plots/${plot})\n        - blah\n`;
 
             // Scope search strictly to this section
             const nextSecPos = text.indexOf("\n## `", secPos + secHeader.length);
