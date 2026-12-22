@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "beab02ddcb5df431",
+        "id": "403a1eac50d4971b",
         "type": "tabs",
         "children": [
           {
-            "id": "f04838643dbfe07a",
+            "id": "ecc3b4c6daa8d250",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "[\"author\"]",
+                "query": "[\"lt-disabledRules\"]",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -214,15 +214,16 @@
       "zotlit:Open Zotero library": false
     }
   },
-  "active": "f04838643dbfe07a",
+  "active": "ecc3b4c6daa8d250",
   "lastOpenFiles": [
+    "vault/templates/sync_experiments.md",
+    "src/experiments/26_12_21_test_obisidina/26_12_21_test_obisidina.md",
     "_config.yml",
     "src/experiments/26_12_21_test_obisidina/plots/0/3_3D_plot.svg",
     "src/experiments/26_12_21_test_obisidina/plots/0/3_3D_plot.html",
     "src/experiments/26_12_21_test_obisidina/plots/0/2_2D_plot.svg",
     "src/experiments/26_12_21_test_obisidina/plots/0/0_1D_plot.svg",
     "src/experiments/26_12_21_test_obisidina/26_12_21_test_obisidina copy.md",
-    "src/experiments/26_12_21_test_obisidina/26_12_21_test_obisidina.md",
     "src/spring_rc/assets/plotly.min.js",
     "src/spring_rc/assets",
     "3_3D_plot.svg",
@@ -234,8 +235,6 @@
     "Users/churroc/Personal/code/disorder_reservoir_research/src/experiments/26_12_21_test_obisidina/plots/0",
     "Users/churroc/Personal/code/disorder_reservoir_research/src/experiments/26_12_21_test_obisidina/plots",
     "Users/churroc/Personal/code/disorder_reservoir_research/src/experiments/26_12_21_test_obisidina",
-    "Users/churroc/Personal/code/disorder_reservoir_research/src/experiments",
-    "vault/templates/sync_experiments.md",
     "src/experiments/26_12_21_test_obisidina/plots/0_1D_plot.png",
     "src/experiments/26_12_21_test_obisidina/plots/0.png",
     "src/experiments/26_12_21_test_obisidina/plots/0.svg",

@@ -7,3 +7,8 @@
 img[alt*="#gh-only"] {
     display: none;
 }
+
+.cm-line:not(.cm-active):has(iframe.html-plot) .cm-link,
+.cm-line:not(.cm-active):has(iframe.html-plot) .cm-url {
+  display: none;
+}

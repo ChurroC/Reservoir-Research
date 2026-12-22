@@ -1,4 +1,6 @@
 <%*
+const GH_PAGES_BASE = "https://churroc.github.io/Reservoir-Research";
+
 const naturalSort = (a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' });
 const getLeadingPrefix = (name) => (name.match(/^\d+/) || [""])[0];
 const getPlotNumber = (filename) => {
@@ -112,15 +114,20 @@ if (plotsFolder && plotsFolder.children) {
             .map(f => {
                 const relPath = prefixFolder ? `./plots/${prefix}/${f.name}` : `./plots/${f.name}`;
                 const matchingHtml = htmlMap.get(f.basename) || null;
+                const cleanHtmlPath = matchingHtml ? matchingHtml.path.replace(/^\/+/, "") : null;
                 const htmlFileUri = matchingHtml && vaultBasePath
-                    ? `file://${encodeURI(`${vaultBasePath}/${matchingHtml.path}`)}`
+                    ? `file://${encodeURI(`${vaultBasePath}/${cleanHtmlPath}`)}`
+                    : null;
+                const ghPagesUrl = matchingHtml
+                    ? `${GH_PAGES_BASE}/${encodeURI(cleanHtmlPath)}`
                     : null;
 
                 return {
                     name: f.name,
                     basename: f.basename,
                     relPath,
-                    htmlFileUri
+                    htmlFileUri,
+                    ghPagesUrl
                 };
             });
 
@@ -136,8 +143,8 @@ if (plotsFolder && plotsFolder.children) {
             }
 
             const newPlotNum = getPlotNumber(plot.name);
-            const plotBlock = plot.htmlFileUri
-                ? `    - **${plot.basename}** ![${plot.name} #gh-only](${plot.relPath}) <iframe src="${plot.htmlFileUri}" class="html-plot"></iframe>\n        - blah\n`
+            const plotBlock = (plot.htmlFileUri && plot.ghPagesUrl)
+                ? `    - **${plot.basename}** ![${plot.name} #gh-only](${plot.relPath})[Click Here to Interactive Plot](${plot.ghPagesUrl}) <iframe src="${plot.htmlFileUri}" class="html-plot"></iframe>\n        - blah\n`
                 : `    - **${plot.name}** ![${plot.name}](${plot.relPath})\n        - blah\n`;
 
             // Scope search strictly to this section
