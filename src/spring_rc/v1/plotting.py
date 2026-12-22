@@ -8,6 +8,7 @@ import numpy.typing as npt
 import plotly.graph_objects as go
 import os
 from plotly.subplots import make_subplots
+import re
 
 FloatArray = npt.NDArray[np.float64]
 
@@ -327,6 +328,11 @@ def save_figure(
         # Strip default browser 8px body margin so we hide the scrollbar
         reset_css = "<style>html, body { margin: 0; padding: 0; overflow: hidden; width: 100%; height: 100%; }</style>"
         html_str = html_str.replace("<head>", f"<head>{reset_css}", 1)
+
+        html_str = re.sub(
+            r'\s+integrity="[^"]+"\s+crossorigin="anonymous"', "", html_str
+        )
+        # Strip the security so htmlpreview works
 
         with open(f"{base_path}.html", "w", encoding="utf-8") as f:
             f.write(html_str)
