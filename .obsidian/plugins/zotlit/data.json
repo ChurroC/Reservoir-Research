@@ -34,10 +34,17 @@
     }
   },
   "reader.recent-colors": [
-    "#ffd400"
+    "#ffd400",
+    "#ff6666"
   ],
   "attachment.folder-path": "vault/literature/attachments",
   "template.folder": "vault/templates",
   "welcome.dismissed": false,
-  "welcome.requested": true
+  "welcome.requested": true,
+  "server.enabled": true,
+  "server.live-update": true,
+  "reader.annotation-colors": {
+    "highlight": "#ff6666",
+    "ink": "#ffd400"
+  }
 }

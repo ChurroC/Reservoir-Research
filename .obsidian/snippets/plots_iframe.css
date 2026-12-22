@@ -12,3 +12,10 @@ img[alt*="#gh-only"] {
 .cm-line:not(.cm-active):has(iframe.html-plot) .cm-url {
   display: none;
 }
+
+.markdown-rendered li:has(iframe.html-plot) > a,
+.markdown-rendered p:has(iframe.html-plot) > a,
+.markdown-rendered li:has(iframe.html-plot) > .external-link,
+.markdown-rendered p:has(iframe.html-plot) > .external-link {
+  display: none;
+}

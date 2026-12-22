@@ -1,8 +1,8 @@
 {
-  "dateFormat": "YYYY_MM_DD",
+  "dateFormat": "YY_MM_DD",
+  "multipleNotesPerDay": false,
   "folder": "",
   "templatePath": "",
-  "multipleNotesPerDay": false,
   "headerFormat": "dddd, D MMMM",
   "headerStyle": "subtle",
   "showMonthSeparators": false,

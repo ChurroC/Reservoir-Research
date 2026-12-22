@@ -1,0 +1,4 @@
+- Worked on [[Experiments/26_09_22_benchmark_mem_cap]] today.
+- Reread from @wringe2024reservoir and made annotation on anderson localization
+- Derived the anderson localization math on my ipad ![Linked Here](../wnotes/pdfs/Spring%20Math.pdf)
+- Also got this plot which proves anderson localtion is happening ![0.1_henon_comparison](../../src/experiments/26_09_22_benchmark_mem_cap/plots/0.1_henon_comparison.png)

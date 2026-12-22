@@ -1,4 +1,4 @@
 {
-  "folder": "notes/daily_logs",
-  "format": "YYYY_MM_DD"
+  "folder": "vault/journal",
+  "format": "YY_MM_DD"
 }
