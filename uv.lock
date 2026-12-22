@@ -3101,7 +3101,7 @@ wheels = [
 [[package]]
 name = "reservoir-research"
 version = "0.1.0"
-source = { virtual = "." }
+source = { editable = "." }
 dependencies = [
     { name = "anywidget" },
     { name = "datashader" },

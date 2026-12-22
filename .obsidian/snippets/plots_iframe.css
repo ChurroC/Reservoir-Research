@@ -1,0 +1,9 @@
+.html-plot {
+  width: 1000px;
+  height: 500px;
+  zoom: 0.585;
+}
+
+img[alt*="#gh-only"] {
+    display: none;
+}

@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "8e28a0044c9dd060",
+        "id": "beab02ddcb5df431",
         "type": "tabs",
         "children": [
           {
-            "id": "ccab8c468ee8fb7b",
+            "id": "f04838643dbfe07a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "vault/literature/wringeReservoirComputingBenchmarks2024.md",
+                "file": "src/experiments/26_12_21_test_obisidina/26_12_21_test_obisidina.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "wringeReservoirComputingBenchmarks2024"
+              "title": "26_12_21_test_obisidina"
             }
           }
         ]
@@ -214,39 +214,44 @@
       "zotlit:Open Zotero library": false
     }
   },
-  "active": "ccab8c468ee8fb7b",
+  "active": "f04838643dbfe07a",
   "lastOpenFiles": [
-    "vault/wnotes/pdfs/Tanh Taylor expansion into springs.pdf",
-    "vault/wnotes/pdfs/Spring Math.pdf",
-    "vault/wnotes/pdfs/Note Nov 10, 2026.pdf",
-    "vault/wnotes/pdfs/ideas/Tanh Taylor expansion into springs.pdf",
-    "vault/wnotes/pdfs/ideas/Spring Math.pdf",
-    "vault/wnotes/pdfs/ideas/Note Nov 10, 2026.pdf",
-    "vault/wnotes/pdfs/ideas",
-    "vault/wnotes/pdfs/wnotes/Ideas/Tanh Taylor expansion into springs.pdf",
-    "vault/wnotes/pdfs/wnotes/Ideas/Spring Math.pdf",
-    "vault/wnotes/pdfs/wnotes/Ideas/Note Nov 10, 2026.pdf",
-    "vault/wnotes/pdfs/wnotes/Ideas",
-    "vault/literature/attachments/zotlit-excerpt-f1ea7136f69c3dbb8ae890f50af348adb6042f9935ca44e26477f7e84f30fa21-f4fe4f0a016649f9607e273becfe33000731f87ed8767100c6459246d7ff944e.webp",
+    "src/experiments/26_12_21_test_obisidina/plots/0/3_3D_plot.svg",
+    "src/experiments/26_12_21_test_obisidina/plots/0/3_3D_plot.html",
+    "src/experiments/26_12_21_test_obisidina/plots/0/2_2D_plot.svg",
+    "src/experiments/26_12_21_test_obisidina/plots/0/0_1D_plot.svg",
+    "src/experiments/26_12_21_test_obisidina/26_12_21_test_obisidina copy.md",
+    "src/experiments/26_12_21_test_obisidina/26_12_21_test_obisidina.md",
+    "src/spring_rc/assets/plotly.min.js",
+    "src/spring_rc/assets",
+    "3_3D_plot.svg",
+    "src/experiments/26_12_21_test_obisidina/plots/0/4_1D_big_plot.svg",
+    "src/experiments/26_12_21_test_obisidina/plots/0/4_1D_big_plot.html",
     "vault/literature/wringeReservoirComputingBenchmarks2024.md",
-    "src/experiments/26_09_30_bayesian_mem_cap/26_09_30_bayesian_mem_cap.md",
-    "vault/templates/sync_experiment.md",
+    "src/experiments/26_12_21_test_obisidina/plots/0/2_2D_plot.html",
+    "Users/churroc/Personal/code/disorder_reservoir_research/src/experiments/26_12_21_test_obisidina/plots/0/3_3D_plot.htmsl",
+    "Users/churroc/Personal/code/disorder_reservoir_research/src/experiments/26_12_21_test_obisidina/plots/0",
+    "Users/churroc/Personal/code/disorder_reservoir_research/src/experiments/26_12_21_test_obisidina/plots",
+    "Users/churroc/Personal/code/disorder_reservoir_research/src/experiments/26_12_21_test_obisidina",
+    "Users/churroc/Personal/code/disorder_reservoir_research/src/experiments",
+    "vault/templates/sync_experiments.md",
+    "src/experiments/26_12_21_test_obisidina/plots/0_1D_plot.png",
+    "src/experiments/26_12_21_test_obisidina/plots/0.png",
+    "src/experiments/26_12_21_test_obisidina/plots/0.svg",
+    "src/experiments/26_12_21_test_obisidina/ad.md",
+    "Untitled.md",
     "vault/templates/init_experiment.md",
-    "src/experiments/26_09_30_bayesian_mem_cap/plots/4_disordered_spring_top_linear_MC.png",
-    "src/experiments/26_09_30_bayesian_mem_cap/plots/0_disorder_spring_mem_cap.png",
+    "vault/templates/zotlit-profile.default.md",
+    "src/experiments/26_09_30_bayesian_mem_cap/26_09_30_bayesian_mem_cap.md",
+    "src/experiments/26_11_17_contrabillity/26_11_17_contrabillity.md",
+    "src/experiments/26_12_21_test_obisidina/plots/0_3D_plot.svg",
+    "src/experiments/26_12_21_test_obisidina/plots/0_2D_plot.svg",
+    "README.md",
     "src/experiments/26_09_22_benchmark_mem_cap/26_09_22_benchmark_mem_cap.md",
-    "src/experiments/26_09_30_bayesian_mem_cap/plots/4_ordered_spring_top_linear_MC.png",
-    "src/experiments/26_09_30_bayesian_mem_cap/plots/0_all_point_order_spring_mem_cap.png",
-    "src/experiments/26_09_30_bayesian_mem_cap/plots/0_all_point_disorder_spring_mem_cap.png",
     "Experiments/26_09_22_benchmark_mem_cap.md",
     "vault/journal/2026_11_17.md",
     "vault/notes/ARTICLES.md",
     "vault/notes/ALL_FOLDERS.md",
-    "vault/templates/zotlit-profile.default.md",
-    "vault/literature/attachments/zotlit-excerpt-1dbbbfda6aa1047d22bfba6e607b233da6b4f26efa2f73e7024f92831fd659c6-c8cea36c0d5337f2b006feba18278c275188ca825829eb84ac4c6ba389265e9b.webp",
-    "vault/literature/attachments/zotlit-excerpt-be0b793227523a8ab07697792c7af66786e7b20e9fc7ffc8be8c479984b13ad2-6a43722c9fa1ce4dee8461cee813036b9139e832ca0f3300ecbef4c988e96163.webp",
-    "vault/literature/attachments/zotlit-excerpt-a390e750cb2f87289b5adb962faf11de1180358699cb2e224e07aa23c351c6df-81828112bbb47ea2cf395ade993809d03daa8d0580a97615797247337ebac77a.webp",
-    "vault/literature/attachments/zotlit-excerpt-826fb8e1c2dc5887274451ee8a98f45ae8a8440801015b8670fb30b142059474-d0a8b16574e6bc65225ad6f93f5422bb961990177b7215fe795530a1934d863e.webp",
     "vault/notes/Today.md",
     "vault/notes/README.md",
     "vault/notes/predicted.md",
@@ -258,12 +263,6 @@
     "Untitled.canvas",
     "Untitled 2.canvas",
     "Untitled 1.canvas",
-    "src/experiments/26_09_22_benchmark_mem_cap/hmm.md",
-    "notes/templates/test.md",
-    "vault/journal/2026_11_19.md",
-    "vault/journal/2026_11_18.md",
-    "vault/journal/2026_11_20.md",
-    "2026-W47.md",
-    "src/experiments/26_10_13_spring_potentials/26_10_13_spring_potentials.md"
+    "src/experiments/26_09_22_benchmark_mem_cap/hmm.md"
   ]
 }

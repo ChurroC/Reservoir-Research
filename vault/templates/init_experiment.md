@@ -10,7 +10,7 @@ const activeFile = tp.config.target_file;
 const expFolder = activeFile.parent;
 
 if (!expFolder || expFolder.isRoot()) {
-    new Notice("Error: Note must be inside an experiment folder.");
+	new Notice(`Error: Expected experiment folder, got "${expFolder?.path ?? "none"}" (file: "${activeFile?.path ?? "none"}").`);
     return;
 }
 
@@ -30,9 +30,10 @@ const sections = fileNames.sort(naturalSort);
 
 // 2. Gather and sort all PNGs in 'plots' subfolder
 const plotsFolder = children.find(c => Array.isArray(c.children) && c.name === "plots");
+const plotExtensions = new Set(["png", "svg"]);
 const plotNames = (plotsFolder && plotsFolder.children)
     ? plotsFolder.children
-        .filter(f => !Array.isArray(f.children) && f.extension === "png")
+        .filter(f => !Array.isArray(f.children) && plotExtensions.has((f.extension || "").toLowerCase()))
         .map(f => f.name)
         .sort((a, b) => getPlotNumber(a) - getPlotNumber(b) || naturalSort(a, b))
     : [];

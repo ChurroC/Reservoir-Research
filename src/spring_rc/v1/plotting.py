@@ -308,7 +308,7 @@ def r_2_plots_grid(
 def save_figure(
     fig: go.Figure,
     filepath: str,
-    format: Literal["png", "svg", "pdf", "jpeg", ""] = "svg",
+    format: Literal["png", "svg", "pdf", "jpeg"] = "svg",
     include_html: bool = False,
     scale: float = 3.0,
 ) -> None:
@@ -320,21 +320,26 @@ def save_figure(
     base_path, _ = os.path.splitext(filepath)
 
     if include_html:
-        html_path = f"{base_path}.html"
-        fig.write_html(html_path)
-        # print(f"Saved interactive plot to: {html_path}")
+        # Tried to have the plotly file on local but obsidian won't allow due to cors gang come on external scripts ok but not local
+        html_str = fig.to_html(
+            include_plotlyjs="cdn",
+        )
+        # Strip default browser 8px body margin so we hide the scrollbar
+        reset_css = "<style>html, body { margin: 0; padding: 0; overflow: hidden; width: 100%; height: 100%; }</style>"
+        html_str = html_str.replace("<head>", f"<head>{reset_css}", 1)
 
-    if format:
-        format = format.lower().strip(".")
-        if format not in ["png", "svg", "pdf", "jpeg"]:
-            raise ValueError(f"Unsupported format: {format}")
+        with open(f"{base_path}.html", "w", encoding="utf-8") as f:
+            f.write(html_str)
 
-        img_path = f"{base_path}.{format}"
-        try:
-            fig.write_image(img_path, scale=scale)
-            # print(f"Saved presentation image to: {img_path}")
-        except Exception as e:
-            print(f"Static export failed need Kaleido and Chrome: {e}")
+    format = format.lower().strip(".")
+    if format not in ["png", "svg", "pdf", "jpeg"]:
+        raise ValueError(f"Unsupported format: {format}")
+
+    img_path = f"{base_path}.{format}"
+    try:
+        fig.write_image(img_path, scale=scale)
+    except Exception as e:
+        print(f"Static export failed need Kaleido and Chrome: {e}")
 
 
 if __name__ == "__main__":

@@ -5,5 +5,8 @@
   "theme": "obsidian",
   "showViewHeader": true,
   "interfaceFontFamily": "Andale Mono,Inter,PT Mono",
-  "baseFontSizeAction": false
+  "baseFontSizeAction": false,
+  "enabledCssSnippets": [
+    "plots_iframe"
+  ]
 }
