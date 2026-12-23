@@ -8,9 +8,42 @@ import numpy.typing as npt
 import plotly.graph_objects as go
 import os
 from plotly.subplots import make_subplots
+import plotly.io as pio
 import re
 
 FloatArray = npt.NDArray[np.float64]
+
+DEFAULT_TEMPLATE_NAME = "spring_rc_dark"
+
+
+def register_default_template(
+    name: str = DEFAULT_TEMPLATE_NAME,
+    width: int = 1000,
+    height: int = 500,
+) -> str:
+    if name not in pio.templates:
+        template = go.layout.Template(pio.templates["plotly_dark"])
+        template.layout.update(
+            width=width,
+            height=height,
+            xaxis=dict(nticks=6),
+            yaxis=dict(nticks=5),
+            legend=dict(
+                orientation="h",
+                yanchor="bottom",
+                y=1.02,
+                xanchor="right",
+                x=1,
+            ),
+        )
+        pio.templates[name] = template
+
+    pio.templates.default = name
+    return name
+
+
+# Activate on import so notebooks/scripts get consistent styling immediately.
+register_default_template()
 
 
 def get_dim(data: np.ndarray) -> int:
@@ -28,6 +61,7 @@ def scatter_plot(
     title: str = "",
     marker_size: float = 1.5,
     opacity: float = 0.8,
+    template: Optional[str] = None,
 ) -> go.Figure:
     """Plotly scatter plot 1D time series or 2D or 3D phase planes,
 
@@ -135,17 +169,9 @@ def scatter_plot(
     y_label = axis_names[1] if len(axis_names) > 1 else default_axes[1]
     z_label = axis_names[2] if len(axis_names) > 2 else default_axes[2]
 
-    layout_update = {
-        "template": "plotly_dark",
-        "title": title,
-        "legend": {
-            "orientation": "h",
-            "yanchor": "bottom",
-            "y": 1.02,
-            "xanchor": "right",
-            "x": 1,
-        },
-    }
+    layout_update = {"title": title}
+    if template is not None:
+        layout_update["template"] = template
 
     if max_dim <= 2:
         layout_update.update({"xaxis_title": x_label, "yaxis_title": y_label})
@@ -160,10 +186,6 @@ def scatter_plot(
             )
         )
 
-    fig.update_layout(width=1000, height=500).update_xaxes(nticks=6).update_yaxes(
-        nticks=5
-    )
-
     return fig
 
 
@@ -174,6 +196,7 @@ def r_2_plots_grid(
     subplot_titles: Optional[Iterable[str]] = None,
     title: str = "",
     n_bins: int = 10,
+    template: Optional[str] = None,
 ) -> go.Figure:
     """Create a multi-panel grid comparing actual vs predicted states with
 
@@ -295,13 +318,10 @@ def r_2_plots_grid(
         fig.update_xaxes(title_text="Actual", row=1, col=col)
         fig.update_yaxes(title_text="Predicted", row=1, col=col)
 
-    fig.update_layout(
-        template="plotly_dark",
-        title=title,
-        height=500,
-        width=1000,
-        showlegend=False,
-    ).update_xaxes(nticks=6).update_yaxes(nticks=5)
+    layout_update = {"title": title, "showlegend": False}
+    if template is not None:
+        layout_update["template"] = template
+    fig.update_layout(**layout_update)
 
     return fig
 

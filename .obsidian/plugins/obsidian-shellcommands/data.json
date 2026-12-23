@@ -26,7 +26,7 @@
     {
       "id": "4sm7vmjl79",
       "platform_specific_commands": {
-        "default": "rsync -avu --delete --include=\"*/\" --include=\"*.pdf\" --exclude=\"*\" ~/Library/CloudStorage/GoogleDrive-*/My*/research/Disorder*/wnotes/ideas/ /Users/churroc/Personal/code/disorder_reservoir_research/vault/wnotes/pdfs/"
+        "default": "rsync -avu --delete --include=\"*/\" --include=\"*.pdf\" --exclude=\"*\" ~/Library/CloudStorage/GoogleDrive-*/My*/research/Disorder*/wnotes/ideas/ /Users/churroc/Personal/code/disorder_reservoir_research/vault/notes/writ_notes"
       },
       "shells": {},
       "alias": "sync_notes",

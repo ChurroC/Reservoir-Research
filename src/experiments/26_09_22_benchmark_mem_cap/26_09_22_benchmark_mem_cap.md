@@ -1,5 +1,5 @@
 
-Look back on this but here I was reading [wringeReservoirComputingBenchmarks2024](../../../vault/literature/wringeReservoirComputingBenchmarks2024.md) and was using testing the linear and nonlinear capacity of reservoirs.
+Look back on this but here I was reading [Reservoir Computing Benchmarks - Wringe et al. (2024)](../../../vault/literature/Reservoir%20Computing%20Benchmarks%20-%20Wringe%20et%20al.%20(2024).md) and was using testing the linear and nonlinear capacity of reservoirs.
 
 ## `0_echo_state.ipynb`
 - We test the echo states memory capacity across delays and also the capacity between non linear and linear memory

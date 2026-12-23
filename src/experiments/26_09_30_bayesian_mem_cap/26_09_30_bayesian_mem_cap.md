@@ -1,5 +1,5 @@
 
-This is still working on same ideas as [26_09_22_benchmark_mem_cap](../26_09_22_benchmark_mem_cap/26_09_22_benchmark_mem_cap.md) and [wringeReservoirComputingBenchmarks2024](../../../vault/literature/wringeReservoirComputingBenchmarks2024.md) except now I'm implementing bayesian optimization with the HPC to try to get results that are hopefully optimized for the benchmarks and not a specific task.
+This is still working on same ideas as [26_09_22_benchmark_mem_cap](../26_09_22_benchmark_mem_cap/26_09_22_benchmark_mem_cap.md) and [Reservoir Computing Benchmarks - Wringe et al. (2024)](../../../vault/literature/Reservoir%20Computing%20Benchmarks%20-%20Wringe%20et%20al.%20(2024).md) except now I'm implementing bayesian optimization with the HPC to try to get results that are hopefully optimized for the benchmarks and not a specific task.
 
 All here I don't have my plots in the proper order yet. So I'm doing it manually right now.
 

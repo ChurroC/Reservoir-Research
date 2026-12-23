@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "e4a6e98bf5a20723",
+        "id": "9c3692209059bf15",
         "type": "tabs",
         "children": [
           {
-            "id": "13b04de52e560e33",
+            "id": "053474a07b11d30c",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -19,16 +19,6 @@
               },
               "icon": "lucide-file",
               "title": "26_12_22"
-            }
-          },
-          {
-            "id": "42c5d0935aa3eba2",
-            "type": "leaf",
-            "state": {
-              "type": "journal-view",
-              "state": {},
-              "icon": "notebook",
-              "title": "Journal"
             }
           }
         ]
@@ -65,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "[\"lt-disabledRules\"]",
+                "query": "[\"id\"]",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -109,6 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "vault/journal/26_12_22.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -129,7 +120,7 @@
               "state": {
                 "file": "vault/journal/26_12_22.md",
                 "linksCollapsed": false,
-                "unlinkedCollapsed": true
+                "unlinkedCollapsed": false
               },
               "icon": "links-going-out",
               "title": "Outgoing links"
@@ -192,13 +183,32 @@
               "title": "Zotero annotations"
             }
           }
-        ],
-        "currentTab": 4
+        ]
+      },
+      {
+        "id": "8457ce3e650bd119",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "70c8ce9badc57309",
+            "type": "leaf",
+            "state": {
+              "type": "zotlit-template-data-explorer",
+              "state": {
+                "itemIndexedKey": "sample:book",
+                "anchorAnnotationKey": null,
+                "root": "note",
+                "collapsedSections": []
+              },
+              "icon": "braces",
+              "title": "Example: Thinking, fast and slow · Fields"
+            }
+          }
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -217,54 +227,53 @@
       "zotlit:Open Zotero library": false
     }
   },
-  "active": "13b04de52e560e33",
+  "active": "be2fcfc7d66da987",
   "lastOpenFiles": [
-    "vault/journal/26_12_21.md",
-    "vault/journal/26_12_22.md",
-    "vault/notes/journal_example.md",
-    "vault/notes/README.md",
-    "src/spring_rc/v1/v1.md",
-    "v1.pdf",
+    "vault/notes/old_notes/PAPERS.md",
+    "vault/notes/old_notes",
+    "vault/notes/todo.md",
+    "vault/notes/old_notes/IDEAS.md",
+    "vault/notes/predicted.md",
     "vault/notes/commands.md",
+    "vault/notes/journal_example.md",
+    "vault/notes/wnotes/pdfs/Tanh Taylor expansion into springs.pdf",
+    "vault/notes/wnotes/pdfs/Spring Math.pdf",
+    "vault/notes/wnotes/pdfs/Note Nov 10, 2026.pdf",
+    "vault/notes/writ_notes/Tanh Taylor expansion into springs.pdf",
+    "vault/notes/writ_notes/Spring Math.pdf",
+    "vault/notes/writ_notes/Note Nov 10, 2026.pdf",
+    "vault/notes/writ_notes",
+    "vault/journal/26_12_22.md",
+    "src/spring_rc/v2/v2.md",
+    "src/experiments/26_12_22_anderson_again/26_12_22_anderson_again.md",
+    "vault/literature/Disordered Mechanical Metamaterials Grant - Searra (2026).md",
+    "vault/literature/pdfs/Seara - Grant - Computing through broken symmetries in disordered mechanical metamaterials.pdf",
+    "vault/literature/Seara - Grant - Computing through broken symmetries in disordered mechanical metamaterials.pdf",
+    "vault/literature/Reservoir Computing Benchmarks - Wringe et al. (2024).md",
+    "vault/literature/attachments/zotlit-excerpt-57a1961e2081bffafc72797b024834b887d48d94ee7994e8cba2b19877c4b354-3a6a69ce9c58dd7f0b9086b1494609c0ac45b50b048665df8cc24f8aa585b82a.webp",
+    "vault/literature/attachments/zotlit-excerpt-5aba92d1f049b1bb2dde90e14f674ab229de4f84914757c2411636cc934032ac-3fee9a205630996c6f5936556c9f561496654690c0f89c892527063100505f22.webp",
+    "vault/literature/attachments/zotlit-excerpt-853a096700cb312e53af7cd799d388fd12ee0a96f20a21dd1e72ad6a6e1c3c8c-773074a7838fa829994cbc0817ea543a172f1bf06957fbd508e5fea24ccf7797.webp",
+    "vault/literature/attachments/zotlit-excerpt-968151ce2a1e3f1e8d988628dd640d296ab46df8b524b93344dc062053140f7e-46773a8bac1b008988633e6125453aa2c8b7e53fceb58c71258b33546fac11c0.webp",
+    "vault/literature/attachments/zotlit-excerpt-0614eb5ba5a1ba9bc4cc90ac7f73a820aea3446caf12126e051b2330a5e40960-9f19ed18d28596c0c3068856b7cfd818229066ba5a28554d5e181c8ab2a563f1.webp",
+    "vault/literature/attachments/zotlit-excerpt-17290018622fa5c4ea5741dbb5377299a80e564c7f9da5f9c3cfd4fcf1c28598-ccf32c02770a173499627530128ce046065b7fd0fd008a1cc17769915bb97b4c.webp",
+    "vault/literature/attachments/zotlit-excerpt-54c6d7810b0ce502956539dbc032089ac8ad7b51f302231bc2ff173add4e0551-361d2239de23621d3079797cf2310a9c5738e18889967a036e03bf9db3467c36.webp",
+    "vault/literature/attachments/zotlit-excerpt-0bb6fd9896935a3ad6a28f1d66d98e6f5adcb3a46a1e59a9be0d505bdc5c13b4-ba68d7489a44c9798a65c159df3e13ac9791a0c7b9c8743b0a245fbe547e3334.webp",
+    "vault/literature/attachments/zotlit-excerpt-b503e76df5478689cca0986d8b5e8e3efa7801ab83fc01959a4287bb23c51b47-b0829d72ab537073ab6c6bcd71e690a755d206ee875b35e814e03a92d3a6a30d.webp",
+    "vault/literature/attachments/zotlit-excerpt-c307c71b63aff0c4aabf7ec306f44cc0dd989cc27e5645e04f443b61230ca9c8-cd23b7e26c8abfd1a91b2dbf31c4143b00e704d529749064d3a90a159b16c8a1.webp",
+    "src/spring_rc/v1/v1.md",
+    "src/spring_rc/v1 copy/v1.md",
+    "vault/notes/old_notes/BIGIDEAS.md",
+    "vault/notes/old_notes/ARTICLES.md",
+    "vault/notes/old_notes/ALL_FOLDERS.md",
+    "README.md",
+    "vault/notes/README.md",
+    "src/experiments/26_09_30_bayesian_mem_cap/26_09_30_bayesian_mem_cap.md",
+    "Experiments/26_09_22_benchmark_mem_cap.md",
+    "vault/journal/26_12_21.md",
     "26_12_21_test_obisidina.md",
-    "Untitled.zotquery",
     "vault/journal/26_11_17.md",
-    "src/spring_rc/v1/0_example.ipynb",
-    "src/spring_rc/v1/plots/0/3_3D_plot.svg",
-    "src/spring_rc/v1/plots/0/3_3D_plot.html",
-    "src/spring_rc/v1/plots/0/2_2D_plot.svg",
-    "src/spring_rc/v1/plots/0/0_1D_plot.svg",
-    "src/spring_rc/v1/plots/0",
-    "src/spring_rc/v1/0_test.ipynb",
-    "vault/notes/ALL_FOLDERS.md",
     "vault/journal/26_11_18.md",
     "vault/journal/26_11_20.md",
-    "vault/journal/26_11_19.md",
-    "vault/journal/26_11_30.md",
-    "src/experiments/26_12_21_test_obisidina/26_12_21_test_obisidina.md",
-    "README.md",
-    "notes/daily_logs/2026_12_22.md",
-    "notes/daily_logs",
-    "notes",
-    "vault/templates/sync_experiments.md",
-    "vault/templates/zotlit-profile.default.md",
-    "file:/Users/churroc/Zotero/storage/8A7HM59R/Wringe et al. - 2024 - Reservoir Computing Benchmarks a review, a taxonomy, some best practices.pdf",
-    "vault/wnotes/pdfs/Experiment #4 – Diode Characteristics.pdf",
-    "vault/literature/wringeReservoirComputingBenchmarks2024.md",
-    "3_3D_plot.svg",
-    "vault/notes/predicted.md",
-    "vault/notes/PAPERS.md",
-    "vault/notes/IDEAS.md",
-    "vault/notes/BIGIDEAS.md",
-    "vault/notes/ARTICLES.md",
-    "vault/templates/init_experiment.md",
-    "src/experiments/26_12_21_test_obisidina/plots/0/3_3D_plot.svg",
-    "src/experiments/26_12_21_test_obisidina/plots/0/2_2D_plot.svg",
-    "src/experiments/26_12_21_test_obisidina/plots/0/0_1D_plot.svg",
-    "src/experiments/26_12_21_test_obisidina/26_12_21_test_obisidina copy.md",
-    "src/experiments/26_12_21_test_obisidina/plots/0/4_1D_big_plot.svg",
-    "src/experiments/26_12_21_test_obisidina/plots/0_1D_plot.png",
-    "src/experiments/26_12_21_test_obisidina/plots/0.png",
     "Untitled.canvas",
     "Untitled 2.canvas",
     "Untitled 1.canvas"
