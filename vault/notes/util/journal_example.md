@@ -1,0 +1,4 @@
+- Worked on [26_10_06_anderson_local](../../../src/experiments/26_10_06_anderson_local/26_10_06_anderson_local.md) today.
+- Reread from [Reservoir Computing Benchmarks - Wringe et al. (2024)](../../literature/Reservoir%20Computing%20Benchmarks%20-%20Wringe%20et%20al.%20(2024).md) and made annotation on anderson localization
+- Derived the anderson localization math on my ipad ![PDF](writ_notes/Spring%20Math.pdf)
+- Also got this plot which proves anderson localtion is happening ![0.1_henon_comparison](../../../src/experiments/26_09_22_benchmark_mem_cap/plots/0.1_henon_comparison.png)

@@ -2,11 +2,9 @@
   "dataview",
   "obsidian-minimal-settings",
   "journal-view",
-  "languagetool",
-  "omnisearch",
-  "text-extractor",
   "templater-obsidian",
-  "ai-image-analyzer",
   "zotlit",
-  "obsidian-shellcommands"
+  "obsidian-shellcommands",
+  "obsidian42-brat",
+  "harper"
 ]

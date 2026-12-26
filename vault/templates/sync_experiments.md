@@ -144,8 +144,8 @@ if (plotsFolder && plotsFolder.children) {
 
             const newPlotNum = getPlotNumber(plot.name);
             const plotBlock = (plot.htmlFileUri && plot.ghPagesUrl)
-                ? `    - **${plot.basename}** ![${plot.name} #gh-only](${plot.relPath})[Click Here to Interactive Plot](${plot.ghPagesUrl}) <iframe src="${plot.htmlFileUri}" class="html-plot"></iframe>\n        - blah\n`
-                : `    - **${plot.name}** ![${plot.name}](${plot.relPath})\n        - blah\n`;
+    ? `    - **${plot.basename}** ![${plot.name} #gh-only](${plot.relPath})[Click Here to Interactive Plot](${plot.ghPagesUrl}) <iframe src="${plot.htmlFileUri}" class="html-plot"></iframe>\n        - blah\n`
+    : `    - **${plot.basename}** ![${plot.name}](${plot.relPath})\n        - blah\n`;
 
             // Scope search strictly to this section
             const nextSecPos = text.indexOf("\n## `", secPos + secHeader.length);

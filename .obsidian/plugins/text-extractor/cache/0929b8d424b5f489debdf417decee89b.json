@@ -1,1 +1,0 @@
-{"path":"src/experiments/26_11_26_control_theory_pendulum/test/pi_darts.pdf","text":"# Page 1^page=1\n0.0 0.2 0.4 0.6 0.8 1.0 u 0.0 0.2 0.4 0.6 0.8 1.0v Monte Carlo π Estimate (N = 180): ̂π ≈ 3.27 Quarter-circle (π/4) Hit (u2 + v2 ≤ 1) Miss\n\n","libVersion":"0.5.0","langs":""}
