@@ -4,29 +4,6 @@
     "type": "split",
     "children": [
       {
-        "id": "a8d64834c2788413",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "1ae8769c50d73f3c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "vault/notes/util/ideas.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "ideas"
-            }
-          }
-        ]
-      },
-      {
         "id": "f2fb6fffee0d72b1",
         "type": "tabs",
         "children": [
@@ -36,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "vault/notes/old_notes/BIGIDEAS.md",
+                "file": "vault/notes/util/todo.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -44,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "BIGIDEAS"
+              "title": "todo"
             }
           }
         ]
@@ -243,10 +220,11 @@
       "obsidian42-brat:BRAT": false
     }
   },
-  "active": "1ae8769c50d73f3c",
+  "active": "2fdba50d90334817",
   "lastOpenFiles": [
-    "vault/notes/old_notes/BIGIDEAS.md",
+    "vault/notes/util/journal_example.md",
     "vault/notes/util/ideas.md",
+    "vault/notes/old_notes/BIGIDEAS.md",
     "vault/notes/old_notes/RANIDEAS.md",
     "file:/Users/churroc/Zotero/storage/TES3T56G/Pierre - WEAK AND STRONG VIBRATION LOCALIZATION IN DISORDERED STRUCTURES A STATISTICAL INVESTIGATION.pdf",
     "vault/literature/Weak and Strong Vibration Localization - C. Pierre (1989).md",
@@ -283,7 +261,6 @@
     "Agents/Skills/web/SKILL.md",
     "Agents/Skills/manage-skills/SKILL.md",
     "Agents/Skills/manage-notes/SKILL.md",
-    "Agents/Skills/explore-vault/SKILL.md",
     "src/spring_rc/v1/plots/0/0_1D_plot.svg",
     "vault/literature/attachments/zotlit-excerpt-57a1961e2081bffafc72797b024834b887d48d94ee7994e8cba2b19877c4b354-3a6a69ce9c58dd7f0b9086b1494609c0ac45b50b048665df8cc24f8aa585b82a.webp",
     "vault/literature/attachments/zotlit-excerpt-5aba92d1f049b1bb2dde90e14f674ab229de4f84914757c2411636cc934032ac-3fee9a205630996c6f5936556c9f561496654690c0f89c892527063100505f22.webp",

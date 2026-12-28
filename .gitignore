@@ -1,5 +1,10 @@
 data/
 
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/
+.obsidian/cache/
+
 # Python-generated files
 __pycache__/
 *.py[oc]

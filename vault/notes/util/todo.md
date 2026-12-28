@@ -5,6 +5,20 @@ Also need to fix up zotero extensions
 and how to link and connect better i guess
 and rewrite v2 with nondimensionality
 
+need to set up sandbox and plug in the papers I wrote and presentations there for school with the papers for myself
+
+then just turn the mathplotlib animation librarty maybe name it somethign with blit?? since what were th eother optiosn caleld like mathplotloom
+fuuhhhh did someone make somethign similar
+https://nely-epfl.github.io/parallel-matplotlib-animation/
+but I think mine is better on a basic note like how to set it up and stuff since we have the same api as mahtplot 
+bruh he even uses ffmeg but also what do you even do thoguh he used a ranodm libraries kinda instead but still also I have process and threads
+burh I have a dyanmic queu
+anyways only way to settle is to comapre benchmarks
+
+stupid ahh name but mathblitzanimate???
+
+and in personal lit put my slides and stuff I've made or shoudl I keep on drive tbh
+
 
 
 
